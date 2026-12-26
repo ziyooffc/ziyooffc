@@ -1,6 +1,6 @@
 ![Wow](./nyan.png)
 ---
-## Hii, I'm Agus Anggara 👋
+## Hii, I'm Ziyo anggara 👋
 
 > **15-year-old Tech & Strategy Enthusiast**
 > Passionate about logical problem-solving, strategic thinking, and visual storytelling.

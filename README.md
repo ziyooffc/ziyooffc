@@ -18,8 +18,8 @@
 ### 🌐 Find Me
 
 <p align="left">
-  <a href="https://github.com/ziyooffc">
-    <img src="https://img.shields.io/badge/GitHub-ziyooffc-181717?style=for-the-badge&logo=github" />
+  <a href="https://tiktok.com/@observerxx92">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
   </a>
   <a href="https://wa.me/6283123448708">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
